@@ -1,0 +1,21 @@
+{
+  "name": "krishilink-server",
+  "version": "1.0.0",
+  "description": "Backend server for KrishiLink platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.1",
+    "express-validator": "^7.3.0",
+    "firebase-admin": "^13.6.0",
+    "mongodb": "^6.20.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
